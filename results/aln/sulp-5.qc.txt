@@ -1,0 +1,3 @@
+PAL2NAL check: PASS (codon alignment matches protein alignment)
+7 sequences, 742 alignment columns, 6 columns with gap fraction > 0.5 (masked)
+Synonymous saturation (dS > 1.5 or not estimable): Cele_WBGene00010789-Cbre_WBGene00190042, Cele_WBGene00010789-Cbri_WBGene00041629, Cele_WBGene00010789-Clat_FL83_10691, Cele_WBGene00010789-Cnig_Cnig_chr_V.g19129, Cele_WBGene00010789-Crem_WBGene00052378, Cbre_WBGene00190042-Cbri_WBGene00041629, Cbre_WBGene00190042-Clat_FL83_10691, Cbre_WBGene00190042-Cnig_Cnig_chr_V.g19129

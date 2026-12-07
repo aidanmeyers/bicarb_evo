@@ -1,0 +1,14 @@
+open /home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/af3/folds_2026_11_30_00_56/sulp_6_cele_wbgene00020914/fold_sulp_6_cele_wbgene00020914_model_0.cif
+color bfactor palette alphafold
+lighting soft
+view
+save /home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/figures/sulp-6_plddt.png supersample 3
+open /home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/chimerax/sulp-6.felomega.defattr
+color byattribute felomega palette 0,#2166ac:0.5,white:1,#b2182b:3,#67001f novalue #bbbbbb
+save /home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/figures/sulp-6_felomega.png supersample 3
+show :95,133,135,139,141,142,145,225,302,482,524,768 atoms
+style :95,133,135,139,141,142,145,225,302,482,524,768 sphere
+color :95,133,135,139,141,142,145,225,302,482,524,768 gold
+open /home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/chimerax/sulp-6.lddt.defattr
+color byattribute xlddt palette 0.4,#d62728:0.7,#ffbf00:1,#e8e8e8 novalue #bbbbbb
+save /home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/figures/sulp-6_lddt.png supersample 3

@@ -1,0 +1,181 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    uahpc-compute096 (AVX512, FMA3, 1511 GB RAM)
+Command: /scratch/acmeyers2/BSC426_526_Fall2026/.conda/envs/bicarb_evo/bin/iqtree3 -s results/aln/family_SLC4.trim.aln -m MFP -B 1000 -alrt 1000 -T 8 --prefix results/trees/family_SLC4 -redo -quiet
+Seed:    29704 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov 29 17:22:28 2026
+Kernel:  AVX+FMA - 8 threads (8 CPU cores detected)
+
+Reading alignment file results/aln/family_SLC4.trim.aln ... Fasta format detected
+Reading fasta file: done in 0.000476122 secs using 96.61% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00123215 secs using 715.2% CPU
+Alignment has 34 sequences with 1019 columns, 889 distinct patterns
+770 parsimony-informative, 50 singleton sites, 199 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.97887e-05 secs using 237.5% CPU
+   1  Cbre_WBGene00150457             40.82%    passed     36.35%
+   2  Cbre_WBGene00152493             26.40%    passed     66.03%
+   3  Cbre_WBGene00155525             26.40%    passed     66.03%
+   4  Cbre_WBGene00155558              8.05%    passed     71.86%
+   5  Cbre_WBGene00160874             26.01%    passed      6.95%
+   6  Cbre_WBGene00194410             16.09%    passed     81.48%
+   7  Cbri_WBGene00025607             27.09%    passed     76.60%
+   8  Cbri_WBGene00026827              9.72%    passed     92.57%
+   9  Cbri_WBGene00032139             25.91%    passed     19.43%
+  10  Cbri_WBGene00036965             40.82%    passed     46.60%
+  11  Cele_WBGene00009920              7.75%    passed     82.09%
+  12  Cele_WBGene00009929             40.82%    passed     33.25%
+  13  Cele_WBGene00019018             27.18%    passed     82.66%
+  14  Cele_WBGene00019844             25.81%    passed     71.93%
+  15  Cino_Sp34_10134620              11.58%    passed     80.60%
+  16  Cino_Sp34_20125500              26.59%    passed     45.34%
+  17  Cino_Sp34_X0091200              40.82%    passed     30.53%
+  18  Cino_Sp34_X0193800              25.81%    passed     41.62%
+  19  Clat_FL83_00298                 26.40%    passed     56.92%
+  20  Clat_FL83_01098                 41.51%    passed     11.16%
+  21  Clat_FL83_04474                 26.40%    passed     64.35%
+  22  Clat_FL83_14316                  9.62%    passed     87.93%
+  23  Cnig_Cni-abts-1                  8.05%    passed     90.65%
+  24  Cnig_Cni-abts-2                 40.24%    passed     43.27%
+  25  Cnig_Cni-abts-3                 27.09%    passed     80.18%
+  26  Cnig_Cnig_chr_X.g24600          25.91%    passed     15.95%
+  27  Crem_WBGene00051441             26.40%    passed     75.72%
+  28  Crem_WBGene00054013             25.61%    passed     63.42%
+  29  Crem_WBGene00058260             41.32%    passed     18.17%
+  30  Crem_WBGene00066611              7.95%    passed     77.64%
+  31  Ctro_Csp11.Scaffold10.g56       26.40%    passed     58.82%
+  32  Ctro_Csp11.Scaffold44.g247      57.02%    passed     37.36%
+  33  Ctro_Csp11.Scaffold629.g16445   27.09%    passed     76.34%
+  34  Ctro_Csp11.Scaffold630.g17027    8.05%    passed     83.50%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                           25.84%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: Cbre_WBGene00155525 is identical to Cbre_WBGene00152493 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.000125885 secs using 689.5% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.005 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -16444.731
+2. Current log-likelihood: -16443.715
+Optimal log-likelihood: -16443.198
+Proportion of invariable sites: 0.019
+Gamma shape alpha: 1.808
+Parameters optimization took 2 rounds (0.078 sec)
+Time for fast ML tree search: 0.387 seconds
+
+NOTE: ModelFinder requires 51 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 1019 epsilon: 0.100) ...
+Akaike Information Criterion:           LG+F+G4
+Corrected Akaike Information Criterion: LG+F+G4
+Bayesian Information Criterion:         LG+G4
+Best-fit model: LG+G4 chosen according to BIC
+
+All model information printed to results/trees/family_SLC4.model.gz
+CPU time for ModelFinder: 182.769 seconds (0h:3m:2s)
+Wall-clock time for ModelFinder: 23.482 seconds (0h:0m:23s)
+Generating 1000 samples for ultrafast bootstrap (seed: 29704)...
+
+NOTE: 22 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -16443.415
+2. Current log-likelihood: -16442.235
+Optimal log-likelihood: -16442.206
+Gamma shape alpha: 1.626
+Parameters optimization took 2 rounds (0.121 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00993204 secs using 796% CPU
+Computing ML distances took 0.010055 sec (of wall-clock time) 0.079924 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000102043 secs using 747.7% CPU
+Constructing RapidNJ tree: done in 0.00218916 secs using 511.1% CPU
+Computing RapidNJ tree took 0.002332 sec (of wall-clock time) 0.012306 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -16462.800
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.645 second
+Computing log-likelihood of 98 initial trees ... 1.719 seconds
+Current best score: -16442.206
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -16442.204
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -16439.792
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 7: -16437.262
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 8: -16436.334
+Iteration 10 / LogL: -16442.715 / Time: 0h:0m:29s
+Iteration 20 / LogL: -16436.879 / Time: 0h:0m:33s
+Finish initializing candidate tree set (14)
+Current best tree score: -16436.334 / CPU time: 9.234
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 22: -16436.144
+Iteration 30 / LogL: -16436.721 / Time: 0h:0m:37s (0h:0m:44s left)
+Iteration 40 / LogL: -16438.704 / Time: 0h:0m:41s (0h:0m:37s left)
+Iteration 50 / LogL: -16441.042 / Time: 0h:0m:45s (0h:0m:31s left)
+Log-likelihood cutoff on original alignment: -16480.958
+Iteration 60 / LogL: -16439.014 / Time: 0h:0m:48s (0h:0m:26s left)
+Iteration 70 / LogL: -16443.836 / Time: 0h:0m:52s (0h:0m:21s left)
+Iteration 80 / LogL: -16438.099 / Time: 0h:0m:55s (0h:0m:17s left)
+Iteration 90 / LogL: -16436.915 / Time: 0h:1m:0s (0h:0m:13s left)
+Iteration 100 / LogL: -16475.945 / Time: 0h:1m:3s (0h:0m:8s left)
+Log-likelihood cutoff on original alignment: -16480.958
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+Iteration 110 / LogL: -16436.572 / Time: 0h:1m:7s (0h:0m:36s left)
+Iteration 120 / LogL: -16476.402 / Time: 0h:1m:11s (0h:0m:32s left)
+TREE SEARCH COMPLETED AFTER 123 ITERATIONS / Time: 0h:1m:12s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -16436.144
+Optimal log-likelihood: -16436.134
+Gamma shape alpha: 1.622
+Parameters optimization took 1 rounds (0.041 sec)
+BEST SCORE FOUND : -16436.134
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.129 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/trees/family_SLC4.splits.nex
+Total tree length: 7.420
+
+Total number of iterations: 123
+CPU time used for tree search: 375.356 sec (0h:6m:15s)
+Wall-clock time used for tree search: 48.522 sec (0h:0m:48s)
+Total CPU time used: 563.271 sec (0h:9m:23s)
+Total wall-clock time used: 72.696 sec (0h:1m:12s)
+
+Computing bootstrap consensus tree...
+Reading input file results/trees/family_SLC4.splits.nex...
+34 taxa and 159 splits.
+Consensus tree written to results/trees/family_SLC4.contree
+Reading input trees file results/trees/family_SLC4.contree
+Log-likelihood of consensus tree: -16436.431
+
+Analysis results written to: 
+  IQ-TREE report:                results/trees/family_SLC4.iqtree
+  Maximum-likelihood tree:       results/trees/family_SLC4.treefile
+  Likelihood distances:          results/trees/family_SLC4.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/trees/family_SLC4.splits.nex
+  Consensus tree:                results/trees/family_SLC4.contree
+  Screen log file:               results/trees/family_SLC4.log
+
+Date and Time: Sun Nov 29 17:23:40 2026

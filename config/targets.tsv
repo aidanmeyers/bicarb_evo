@@ -1,0 +1,14 @@
+# family	locus	(C. elegans gene names; WBGene IDs also accepted)
+# Sherman et al. 2005 (Am J Physiol Cell Physiol, doi:10.1152/ajpcell.00071.2005) cloned 4 abts (SLC4) and 8 sulp (SLC26) genes.
+SLC4	abts-1
+SLC4	abts-2
+SLC4	abts-3
+SLC4	abts-4
+SLC26	sulp-1
+SLC26	sulp-2
+SLC26	sulp-3
+SLC26	sulp-4
+SLC26	sulp-5
+SLC26	sulp-6
+SLC26	sulp-7
+SLC26	sulp-8

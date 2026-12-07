@@ -1,0 +1,5 @@
+Kruskal-Wallis FEL_omega across domains: H=7.19, p=0.066 (4 domains)
+Kruskal-Wallis lddt across domains: H=179.09, p=1.39e-38 (4 domains)
+Spearman FEL_omega vs min_plddt: rho=-0.224, p=3.91e-10, n=761
+Spearman FEL_omega vs lddt: rho=-0.287, p=3.76e-11, n=510
+Spearman FEL_omega vs ca_dev: rho=0.235, p=7.45e-08, n=510

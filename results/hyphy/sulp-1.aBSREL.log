@@ -1,0 +1,123 @@
+
+Analysis Description
+--------------------
+aBSREL (Adaptive branch-site random effects likelihood) uses an adaptive
+random effects branch-site model framework to test whether each branch
+has evolved under positive selection, using a procedure which infers an
+optimal number of rate categories per branch. v2.2 adds support for
+multiple-hit models. v2.3 adds support for SRV. v2.5 adds support for
+ancestral state reconstruction, identification of sites contributing to
+selection signal, and some diagnostics. v2.6 adds tree reports and ASCII
+art
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+
+- __Citation__:  Less Is More: An Adaptive Branch-Site Random Effects Model for
+Efficient Detection of Episodic Diversifying Selection (2015). Mol Biol
+Evol 32 (5): 1342-1353. 
+
+- __Written by__: Sergei L Kosakovsky Pond, Ben Murrell, Steven Weaver and Temple iGEM /
+UCSD viral evolution group
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 2.6
+
+[Advanced option] Bag of little bootstrap alignment resampling rate (permissible range = [0.01,1], default value = 1): blb: 1
+
+>code => Universal
+/home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/trees/sulp-1.nwk
+results/trees/sulp-1.nwk
+
+>Loaded a multiple sequence alignment with **5** sequences, **729** codons, and **1** partitions from `/home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/aln/sulp-1.codon.aln`
+
+>branches => All
+
+>multiple-hits => None
+
+>srv => No
+
+
+### * Selected 7 branches for testing: `Cele_WBGene00016945, Cbri_WBGene00033557, Cnig_Cni_sulp_1, Node3, Crem_WBGene00068988, Node2, Cino_Sp34_10329000`
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+
+>kill-zero-lengths => Yes
+* Log(L) = -7658.75, AIC-c = 15347.55 (15 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.594
+
+### Fitting the baseline model with a single dN/dS class per branch, and no site-to-site variation. 
+* Log(L) = -6482.61, AIC-c = 13021.66 (28 estimated parameters)
+* Branch-level non-synonymous/synonymous rate ratio distribution has median  0.03, and 95% of the weight in  0.01 -  0.32
+
+### Determining the optimal number of rate classes per branch using a step up procedure
+
+|              Branch               |  Length  |  Rates   |     Max. dN/dS     |    Log(L)     |     AIC-c     |Best AIC-c so far|
+|-----------------------------------|----------|----------|--------------------|---------------|---------------|-----------------|
+|        Cino_Sp34_10329000         |   0.38   |    2     |    0.19 (16.06%)   |   -6480.06    |   13020.63    |    13020.63     |
+|        Cino_Sp34_10329000         |   0.38   |    3     |    3.27 ( 0.99%)   |   -6478.78    |   13022.14    |    13020.63     |
+|        Cele_WBGene00016945        |   0.25   |    2     |   31.48 ( 1.91%)   |   -6467.86    |   13000.30    |    13000.30     |
+|        Cele_WBGene00016945        |   0.25   |    3     |   48.85 ( 1.33%)   |   -6468.49    |   13005.64    |    13000.30     |
+|        Crem_WBGene00068988        |   0.21   |    2     |    4.78 ( 1.33%)   |   -6452.20    |   12973.05    |    12973.05     |
+|        Crem_WBGene00068988        |   0.21   |    3     |    8.87 ( 0.83%)   |   -6452.69    |   12978.12    |    12973.05     |
+|               Node3               |   0.14   |    2     |    0.85 ( 3.89%)   |   -6448.57    |   12969.87    |    12969.87     |
+|               Node3               |   0.14   |    3     |  790.69 ( 0.67%)   |   -6448.16    |   12973.14    |    12969.87     |
+|               Node2               |   0.03   |    2     |    0.38 (97.16%)   |   -6448.53    |   12973.89    |    12969.87     |
+|        Cbri_WBGene00033557        |   0.03   |    2     |    0.05 (48.47%)   |   -6448.57    |   12973.96    |    12969.87     |
+|          Cnig_Cni_sulp_1          |   0.02   |    2     |    0.49 ( 1.95%)   |   -6448.59    |   12974.01    |    12969.87     |
+
+### Rate class analyses summary
+*  4 branches with **2** rate classes
+*  3 branches with **1** rate classes
+
+### Annotated Tree
+(Cele_WBGene00016945{2},((Cbri_WBGene00033557{1},Cnig_Cni_sulp_1{1})Node3{2},Crem_WBGene00068988{2})Node2{1},Cino_Sp34_10329000{2})
+
+----
+
+```
+|-------------------Cele_WBGene00016945 (2)
+|              |--Cbri_WBGene00033557 (1)
+|  |-----------+Node3 (2)
+|  |           |--Cnig_Cni_sulp_1 (1)
+|--+Node2 (1)
+|  |----------------Crem_WBGene00068988 (2)
+|-----------------------------Cino_Sp34_10329000 (2)
+```
+
+
+### Improving parameter estimates of the adaptive rate class model
+* Log(L) = -6436.09, AIC-c = 12944.93 (36 estimated parameters)
+
+### Testing selected branches for selection
+
+|              Branch               |  Rates   |     Max. dN/dS     | Sites @ EBF>=100 |      Test LRT      |Uncorrected p-value |
+|-----------------------------------|----------|--------------------|------------------|--------------------|--------------------|
+|        Cino_Sp34_10329000         |     2    |    0.20 (14.14%)   |       N/A        |        0.00        |       1.00000      |
+|        Cele_WBGene00016945        |     2    |    9.61 ( 1.71%)   |          7       |        1.02        |       0.24263      |
+|        Crem_WBGene00068988        |     2    |    2.99 ( 1.29%)   |          5       |        0.55        |       0.32019      |
+|               Node3               |     2    |    0.82 ( 3.89%)   |       N/A        |        0.00        |       1.00000      |
+|               Node2               |     1    |   0.46 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+|        Cbri_WBGene00033557        |     1    |   0.03 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+|          Cnig_Cni_sulp_1          |     1    |   0.01 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+----
+### Adaptive branch site random effects likelihood test 
+Likelihood ratio test for episodic diversifying positive selection at Holm-Bonferroni corrected _p =   0.0500_ found **0** branches under selection among **7** tested.
+
+
+### Annotated Tree
+(Cele_WBGene00016945,((Cbri_WBGene00033557,Cnig_Cni_sulp_1)Node3,Crem_WBGene00068988)Node2,Cino_Sp34_10329000)
+
+----
+
+```
+|-------------------Cele_WBGene00016945 (N.S)
+|              |--Cbri_WBGene00033557 (N.S)
+|  |-----------+Node3 (N.S)
+|  |           |--Cnig_Cni_sulp_1 (N.S)
+|--+Node2 (N.S)
+|  |----------------Crem_WBGene00068988 (N.S)
+|-----------------------------Cino_Sp34_10329000 (N.S)
+```
+

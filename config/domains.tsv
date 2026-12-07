@@ -1,0 +1,46 @@
+# locus	domain	start	end	source
+# Coordinates are residue numbers in the C. elegans protein (longest isoform used by the pipeline; check results/orthologs/<locus>.faa).
+# Fill from InterPro/UniProt for each C. elegans protein, or from TM helices in your AlphaFold model.
+# SLC4 suggested categories: Nterm_cytoplasmic, TMD_core (TM1-4, TM8-11), TMD_gate (TM5-7, TM12-14), EL3/loops, Cterm_tail
+# SLC26 suggested categories: Nterm_cytoplasmic, TMD_core, TMD_gate, STAS, IVS_loop, Cterm_tail
+# Example rows (placeholders, NOT real coordinates):
+#abts-1	Nterm_cytoplasmic	1	420	InterPro IPR013769
+#abts-1	TMD	421	1100	InterPro IPR011531
+abts-1  Nterm_disordered   1     83    UniProt_disordered_1-62
+abts-1  Nterm_cytoplasmic  84    495   InterPro_Band3_cytoplasmic_84-221_253-440
+abts-1  TMD                496   1059  InterPro_bicarbonate_transporter_TM
+abts-1  Cterm_tail         1060  1215  UniProt_disordered_1147-1215
+abts-2  Nterm_cytoplasmic  1     228   UniProt_G5EGB9_no_domain_annotated
+abts-2  TMD                229   736   InterPro_bicarbonate_transporter_TM_229-405_416-736
+abts-2  Cterm_tail         737   9999  UniProt_G5EGB9_to_end
+abts-3  Nterm_cytoplasmic  1     500   UniProt_A0A3B1E616_disordered_89-114_158-179_209-240
+abts-3  TMD                501   1043  InterPro_bicarbonate_transporter_TM_501-1041
+abts-4  Nterm_disordered   1     80    UniProt_disordered_1-22
+abts-4  Nterm_cytoplasmic  81    598   InterPro_Band3_cytoplasmic_81-365
+abts-4  TMD                599   930   InterPro_bicarbonate_transporter_TM_599-931
+abts-4  Cterm_tail         931   956   UniProt_disordered_931-956
+sulp-1  Nterm_TMD         1     522   UniProt_G5EED0_before_STAS
+sulp-1  STAS              523   689   InterPro_STAS
+sulp-1  Cterm_tail        690   9999  UniProt_G5EED0_to_end
+sulp-2  Nterm_TMD         1     498   UniProt_G5EDS5_before_STAS
+sulp-2  STAS              499   628   InterPro_STAS
+sulp-2  Cterm_tail        629   9999  UniProt_G5EDS5_to_end
+sulp-3  Nterm_TMD         1     545   UniProt_Q94225_before_STAS
+sulp-3  STAS              546   700   PROSITE_STAS
+sulp-3  Cterm_tail        701   9999  UniProt_Q94225_disordered_728-782
+sulp-4  Nterm_TMD         1     558   UniProt_G5EEA7_before_STAS
+sulp-4  STAS              559   719   InterPro_STAS
+sulp-4  Cterm_tail        720   9999  UniProt_G5EEA7_to_end
+sulp-5  Nterm_TMD         1     547   UniProt_O17951_before_STAS
+sulp-5  STAS              548   706   InterPro_STAS
+sulp-5  Cterm_tail        707   9999  UniProt_O17951_to_end
+sulp-6  Nterm_disordered  1     25    UniProt_disordered_1-25
+sulp-6  Nterm_TMD         26    584   UniProt_A0A8S5I9P8_before_STAS
+sulp-6  STAS              585   762   InterPro_STAS_incl_disordered_634-663
+sulp-6  Cterm_tail        763   9999  UniProt_A0A8S5I9P8_to_end
+sulp-7  Nterm_TMD         1     470   UniProt_G5EC30_before_STAS
+sulp-7  STAS              471   570   InterPro_STAS
+sulp-7  Cterm_tail        571   9999  UniProt_G5EC30_to_end
+sulp-8  Nterm_TMD         1     483   UniProt_G5EFB2_before_STAS
+sulp-8  STAS              484   605   InterPro_STAS
+sulp-8  Cterm_tail        606   9999  UniProt_G5EFB2_to_end

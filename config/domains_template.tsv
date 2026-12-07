@@ -1,0 +1,8 @@
+# locus	domain	start	end	source
+# Coordinates are residue numbers in the C. elegans protein (longest isoform used by the pipeline; check results/orthologs/<locus>.faa).
+# Fill from InterPro/UniProt for each C. elegans protein, or from TM helices in your AlphaFold model.
+# SLC4 suggested categories: Nterm_cytoplasmic, TMD_core (TM1-4, TM8-11), TMD_gate (TM5-7, TM12-14), EL3/loops, Cterm_tail
+# SLC26 suggested categories: Nterm_cytoplasmic, TMD_core, TMD_gate, STAS, IVS_loop, Cterm_tail
+# Example rows (placeholders, NOT real coordinates):
+#abts-1	Nterm_cytoplasmic	1	420	InterPro IPR013769
+#abts-1	TMD	421	1100	InterPro IPR011531

@@ -1,0 +1,53 @@
+== OrthoFinder
+SIMPLE USAGE:
+ Run full OrthoFinder analysis on FASTA format proteomes in <dir>
+   orthofinder [options] -f <dir>
+
+== DIAMOND
+diamond version 2.2.9
+
+== FAMSA
+FAMSA (Fast and Accurate Multiple Sequence Alignment) 
+  version 2.4.1-45c9b2b (2025-05-09)
+  S. Deorowicz, A. Debudaj-Grabysz, A. Gudys
+
+== FastTree
+Detailed usage for FastTree 2.2.0 Double precision:
+FastTree [-nt] [-n 100] [-quote] [-pseudo | -pseudo 1.0]
+           [-boot 1000 | -nosupport]
+
+== MAFFT
+v7.526 (2024/Apr/26)
+
+== PAL2NAL
+pal2nal.pl  (v14)
+Usage:  pal2nal.pl  pep.aln  nuc.fasta  [nuc.fasta...]  [options]
+    pep.aln:    protein alignment either in CLUSTAL or FASTA format
+
+== trimAl
+trimAl v1.5.rev1 build[2025-11-25]
+
+== IQ-TREE
+get_versions.sh: line 2: iqtree2: command not found
+
+== IQ-TREE_alt
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+
+== HyPhy
+HYPHY 2.5.104(MP) for Linux on x86_64 x86 SSE4 SIMD zlib (v1.3.2)
+
+== US-align
+ ********************************************************************
+ * US-align (Version 20241108)                                      *
+ * Universal Structure Alignment of Proteins and Nucleic Acids      *
+
+== Python
+Python 3.11.18
+
+numpy 2.4.6
+scipy 1.17.1
+pandas 3.1.1
+matplotlib 3.11.2
+Bio 1.88

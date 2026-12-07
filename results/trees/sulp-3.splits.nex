@@ -1,0 +1,55 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=8;
+TAXLABELS
+[1] 'Cele_WBGene00018283'
+[2] 'Cbre_WBGene00162777'
+[3] 'Cbri_WBGene00041248'
+[4] 'Cino_Sp34_X0164200'
+[5] 'Clat_FL83_02013'
+[6] 'Cnig_Cni-sulp-3'
+[7] 'Crem_WBGene00065495'
+[8] 'Ctro_Csp11.Scaffold629.g11019'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=8 nsplits=32;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 8,
+	77	 2 8,
+	100	 3,
+	100	 6,
+	100	 3 6,
+	100	 5,
+	100	 7,
+	100	 5 7,
+	26	 1 2 4 8,
+	96	 1 4,
+	100	 4,
+	100	 1,
+	13	 2 3 6,
+	55	 1 4 5 7,
+	1	 4 5 7,
+	17	 1 3 4 6,
+	7	 5 7 8,
+	0	 3 4 6,
+	1	 1 5 7,
+	3	 1 2 4,
+	0	 2 4 8,
+	2	 1 4 8,
+	0	 1 8,
+	1	 1 3 6,
+	1	 1 2 8,
+	0	 4 8,
+	0	 1 2 3 6,
+	1	 3 6 8,
+	0	 2 5 7,
+	0	 2 4,
+	0	 1 5 7 8,
+;
+END; [Splits]
+

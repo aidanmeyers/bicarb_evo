@@ -1,0 +1,159 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    uahpc-compute096 (AVX512, FMA3, 1511 GB RAM)
+Command: /scratch/acmeyers2/BSC426_526_Fall2026/.conda/envs/bicarb_evo/bin/iqtree3 -s results/aln/sulp-2.codon.aln -st DNA -m MFP -B 1000 -T 8 --prefix results/trees/sulp-2 -redo -quiet
+Seed:    151159 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov 29 17:23:52 2026
+Kernel:  AVX+FMA - 8 threads (8 CPU cores detected)
+
+Reading alignment file results/aln/sulp-2.codon.aln ... Fasta format detected
+Reading fasta file: done in 0.000296116 secs using 49.64% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00275588 secs using 436.7% CPU
+Alignment has 8 sequences with 2445 columns, 1285 distinct patterns
+1134 parsimony-informative, 451 singleton sites, 860 constant sites
+                              Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.40939e-05 secs using 654.1% CPU
+   1  Cele_WBGene00017464            20.00%    passed     20.69%
+   2  Cbre_WBGene00151375            21.96%    passed     74.66%
+   3  Cbri_WBGene00035122             7.98%    passed     21.53%
+   4  Cino_Sp34_X0237100             16.56%    passed     35.21%
+   5  Clat_FL83_00486                 3.80%    passed     64.88%
+   6  Cnig_Cni-sulp-2                 7.98%    passed     47.88%
+   7  Crem_WBGene00051652             5.40%    passed     68.88%
+   8  Ctro_Csp11.Scaffold626.g6603   14.72%    passed      7.17%
+****  TOTAL                          12.30%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 4.31538e-05 secs using 672% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -14989.835
+Optimal log-likelihood: -14989.475
+Rate parameters:  A-C: 1.55980  A-G: 2.95211  A-T: 0.70800  C-G: 1.28480  C-T: 3.39032  G-T: 1.00000
+Base frequencies:  A: 0.298  C: 0.204  G: 0.211  T: 0.287
+Proportion of invariable sites: 0.179
+Gamma shape alpha: 1.861
+Parameters optimization took 1 rounds (0.021 sec)
+Time for fast ML tree search: 0.122 seconds
+
+NOTE: ModelFinder requires 8 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 2445 epsilon: 0.100) ...
+Akaike Information Criterion:           GTR+F+I+G4
+Corrected Akaike Information Criterion: GTR+F+I+G4
+Bayesian Information Criterion:         TPM3u+F+I+G4
+Best-fit model: TPM3u+F+I+G4 chosen according to BIC
+
+All model information printed to results/trees/sulp-2.model.gz
+CPU time for ModelFinder: 11.741 seconds (0h:0m:11s)
+Wall-clock time for ModelFinder: 1.696 seconds (0h:0m:1s)
+Generating 1000 samples for ultrafast bootstrap (seed: 151159)...
+
+NOTE: 6 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 2.120 / Estimate: 0.000, 0.795 / LogL: -15005.287
+Init pinv, alpha: 0.039, 2.120 / Estimate: 0.044, 0.921 / LogL: -15002.378
+Init pinv, alpha: 0.078, 2.120 / Estimate: 0.167, 1.749 / LogL: -14994.188
+Init pinv, alpha: 0.117, 2.120 / Estimate: 0.166, 1.735 / LogL: -14994.229
+Init pinv, alpha: 0.156, 2.120 / Estimate: 0.168, 1.772 / LogL: -14994.144
+Init pinv, alpha: 0.195, 2.120 / Estimate: 0.193, 2.191 / LogL: -14993.799
+Init pinv, alpha: 0.234, 2.120 / Estimate: 0.198, 2.307 / LogL: -14993.904
+Init pinv, alpha: 0.274, 2.120 / Estimate: 0.199, 2.344 / LogL: -14993.948
+Init pinv, alpha: 0.313, 2.120 / Estimate: 0.198, 2.324 / LogL: -14993.924
+Init pinv, alpha: 0.352, 2.120 / Estimate: 0.199, 2.345 / LogL: -14993.951
+Optimal pinv,alpha: 0.193, 2.191 / LogL: -14993.799
+
+Parameters optimization took 0.249 sec
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.000150919 secs using 766% CPU
+Computing ML distances took 0.000646 sec (of wall-clock time) 0.004590 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 6.29425e-05 secs using 756.2% CPU
+Constructing RapidNJ tree: done in 0.000270128 secs using 752.2% CPU
+Computing RapidNJ tree took 0.000382 sec (of wall-clock time) 0.002932 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -14993.799
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.097 second
+Computing log-likelihood of 44 initial trees ... 0.098 seconds
+Current best score: -14993.799
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -14993.787
+Iteration 10 / LogL: -14993.970 / Time: 0h:0m:2s
+Iteration 20 / LogL: -14993.873 / Time: 0h:0m:2s
+Finish initializing candidate tree set (1)
+Current best tree score: -14993.787 / CPU time: 0.459
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -14993.787 / Time: 0h:0m:2s (0h:0m:2s left)
+UPDATE BEST LOG-LIKELIHOOD: -14993.787
+Iteration 40 / LogL: -14993.847 / Time: 0h:0m:2s (0h:0m:1s left)
+Iteration 50 / LogL: -14993.849 / Time: 0h:0m:3s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -15009.803
+UPDATE BEST LOG-LIKELIHOOD: -14993.787
+Iteration 60 / LogL: -14993.843 / Time: 0h:0m:3s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -14993.787
+Iteration 70 / LogL: -14994.040 / Time: 0h:0m:3s (0h:0m:0s left)
+UPDATE BEST LOG-LIKELIHOOD: -14993.787
+UPDATE BEST LOG-LIKELIHOOD: -14993.787
+Iteration 80 / LogL: -14993.787 / Time: 0h:0m:3s (0h:0m:0s left)
+UPDATE BEST LOG-LIKELIHOOD: -14993.787
+Iteration 90 / LogL: -14993.921 / Time: 0h:0m:3s (0h:0m:0s left)
+Iteration 100 / LogL: -14993.815 / Time: 0h:0m:3s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -15009.803
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:3s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -14993.787
+Optimal log-likelihood: -14993.779
+Rate parameters:  A-C: 1.68191  A-G: 3.67406  A-T: 1.00000  C-G: 1.68191  C-T: 3.67406  G-T: 1.00000
+Base frequencies:  A: 0.298  C: 0.204  G: 0.211  T: 0.287
+Proportion of invariable sites: 0.191
+Gamma shape alpha: 2.160
+Parameters optimization took 1 rounds (0.002 sec)
+BEST SCORE FOUND : -14993.779
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/trees/sulp-2.splits.nex
+Total tree length: 2.861
+
+Total number of iterations: 102
+CPU time used for tree search: 12.324 sec (0h:0m:12s)
+Wall-clock time used for tree search: 1.604 sec (0h:0m:1s)
+Total CPU time used: 27.433 sec (0h:0m:27s)
+Total wall-clock time used: 3.761 sec (0h:0m:3s)
+
+Computing bootstrap consensus tree...
+Reading input file results/trees/sulp-2.splits.nex...
+8 taxa and 21 splits.
+Consensus tree written to results/trees/sulp-2.contree
+Reading input trees file results/trees/sulp-2.contree
+Log-likelihood of consensus tree: -14993.779
+
+Analysis results written to: 
+  IQ-TREE report:                results/trees/sulp-2.iqtree
+  Maximum-likelihood tree:       results/trees/sulp-2.treefile
+  Likelihood distances:          results/trees/sulp-2.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/trees/sulp-2.splits.nex
+  Consensus tree:                results/trees/sulp-2.contree
+  Screen log file:               results/trees/sulp-2.log
+
+Date and Time: Sun Nov 29 17:23:56 2026

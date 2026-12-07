@@ -1,0 +1,40 @@
+# locus	species_tag	seq_id_or_NONE
+# Use only after inspecting the family tree (results/trees/<family>.treefile) to resolve 1:many or many:many cases,
+# e.g. pick the briggsae copy that is sister to the C. elegans gene. Record your reasoning in the paper.
+#abts-1	Cbri	Cbri_WBGene00000000
+sulp-4	Cino	Cino_Sp34_50145600
+sulp-4	Ctro	Ctro_Csp11.Scaffold629.g7765
+sulp-4	Cbri	Cbri_WBGene00041630
+sulp-4	Cnig	Cnig_Cnig_chr_V.g19128
+sulp-4	Crem	Crem_WBGene00052377
+sulp-4	Clat	Clat_FL83_10690
+sulp-5	Cbre	Cbre_WBGene00190042
+sulp-5	Ctro	Ctro_Csp11.Scaffold629.g7767
+sulp-5	Cbri	Cbri_WBGene00041629
+sulp-5	Cnig	Cnig_Cnig_chr_V.g19129
+sulp-5	Crem	Crem_WBGene00052378
+sulp-5	Clat	Clat_FL83_10691
+sulp-4	Cino	Cino_Sp34_50145600
+sulp-4	Ctro	Ctro_Csp11.Scaffold629.g7765
+sulp-4	Cbri	Cbri_WBGene00041630
+sulp-4	Cnig	Cnig_Cnig_chr_V.g19128
+sulp-4	Crem	Crem_WBGene00052377
+sulp-4	Clat	Clat_FL83_10690
+sulp-5	Cbre	Cbre_WBGene00190042
+sulp-5	Ctro	Ctro_Csp11.Scaffold629.g7767
+sulp-5	Cbri	Cbri_WBGene00041629
+sulp-5	Cnig	Cnig_Cnig_chr_V.g19129
+sulp-5	Crem	Crem_WBGene00052378
+sulp-5	Clat	Clat_FL83_10691
+sulp-4	Cino	Cino_Sp34_50145600
+sulp-4	Ctro	Ctro_Csp11.Scaffold629.g7765
+sulp-4	Cbri	Cbri_WBGene00041630
+sulp-4	Cnig	Cnig_Cnig_chr_V.g19128
+sulp-4	Crem	Crem_WBGene00052377
+sulp-4	Clat	Clat_FL83_10690
+sulp-5	Cbre	Cbre_WBGene00190042
+sulp-5	Ctro	Ctro_Csp11.Scaffold629.g7767
+sulp-5	Cbri	Cbri_WBGene00041629
+sulp-5	Cnig	Cnig_Cnig_chr_V.g19129
+sulp-5	Crem	Crem_WBGene00052378
+sulp-5	Clat	Clat_FL83_10691

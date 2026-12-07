@@ -1,0 +1,154 @@
+
+Analysis Description
+--------------------
+aBSREL (Adaptive branch-site random effects likelihood) uses an adaptive
+random effects branch-site model framework to test whether each branch
+has evolved under positive selection, using a procedure which infers an
+optimal number of rate categories per branch. v2.2 adds support for
+multiple-hit models. v2.3 adds support for SRV. v2.5 adds support for
+ancestral state reconstruction, identification of sites contributing to
+selection signal, and some diagnostics. v2.6 adds tree reports and ASCII
+art
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+
+- __Citation__:  Less Is More: An Adaptive Branch-Site Random Effects Model for
+Efficient Detection of Episodic Diversifying Selection (2015). Mol Biol
+Evol 32 (5): 1342-1353. 
+
+- __Written by__: Sergei L Kosakovsky Pond, Ben Murrell, Steven Weaver and Temple iGEM /
+UCSD viral evolution group
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 2.6
+
+[Advanced option] Bag of little bootstrap alignment resampling rate (permissible range = [0.01,1], default value = 1): blb: 1
+
+>code => Universal
+/home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/trees/sulp-3.nwk
+results/trees/sulp-3.nwk
+
+>Loaded a multiple sequence alignment with **8** sequences, **857** codons, and **1** partitions from `/home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/aln/sulp-3.codon.aln`
+
+>branches => All
+
+>multiple-hits => None
+
+>srv => No
+
+
+### * Selected 13 branches for testing: `Cele_WBGene00018283, Cbre_WBGene00162777, Ctro_Csp11_Scaffold629_g11019, Node4, Cbri_WBGene00041248, Cnig_Cni_sulp_3, Node7, Node3, Clat_FL83_02013, Crem_WBGene00065495, Node10, Node2, Cino_Sp34_X0164200`
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+
+>kill-zero-lengths => Yes
+* Log(L) = -10703.34, AIC-c = 21448.72 (21 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  0.767
+
+### Fitting the baseline model with a single dN/dS class per branch, and no site-to-site variation. 
+* Log(L) = -9254.20, AIC-c = 18588.88 (40 estimated parameters)
+* Branch-level non-synonymous/synonymous rate ratio distribution has median  0.05, and 95% of the weight in  0.00 -  0.07
+
+### Determining the optimal number of rate classes per branch using a step up procedure
+
+|              Branch               |  Length  |  Rates   |     Max. dN/dS     |    Log(L)     |     AIC-c     |Best AIC-c so far|
+|-----------------------------------|----------|----------|--------------------|---------------|---------------|-----------------|
+|        Cino_Sp34_X0164200         |   0.18   |    2     |    0.41 (15.82%)   |   -9250.59    |   18585.70    |    18585.70     |
+|        Cino_Sp34_X0164200         |   0.18   |    3     |   >1000 ( 1.26%)   |   -9248.27    |   18585.12    |    18585.12     |
+|        Cino_Sp34_X0164200         |   0.18   |    4     |   71.43 ( 1.05%)   |   -9248.51    |   18589.65    |    18585.12     |
+|        Cele_WBGene00018283        |   0.17   |    2     |    0.78 ( 8.51%)   |   -9241.60    |   18575.83    |    18575.83     |
+|        Cele_WBGene00018283        |   0.17   |    3     |    6.21 ( 0.87%)   |   -9241.31    |   18579.31    |    18575.83     |
+|   Ctro_Csp11_Scaffold629_g11019   |   0.14   |    2     |    0.97 ( 6.42%)   |   -9232.68    |   18562.06    |    18562.06     |
+|   Ctro_Csp11_Scaffold629_g11019   |   0.14   |    3     |   92.40 ( 0.69%)   |   -9232.43    |   18565.61    |    18562.06     |
+|        Cbre_WBGene00162777        |   0.14   |    2     |    2.53 ( 4.68%)   |   -9212.43    |   18525.60    |    18525.60     |
+|        Cbre_WBGene00162777        |   0.14   |    3     |  124.93 ( 2.12%)   |   -9207.93    |   18520.68    |    18520.68     |
+|        Cbre_WBGene00162777        |   0.14   |    4     |   96.99 ( 2.14%)   |   -9207.94    |   18524.75    |    18520.68     |
+|               Node7               |   0.11   |    2     |    1.38 ( 8.08%)   |   -9200.94    |   18510.75    |    18510.75     |
+|               Node7               |   0.11   |    3     |   23.18 ( 1.20%)   |   -9199.32    |   18511.58    |    18510.75     |
+|              Node10               |   0.10   |    2     |    2.01 ( 5.00%)   |   -9186.57    |   18486.08    |    18486.08     |
+|              Node10               |   0.10   |    3     |    2.72 ( 2.97%)   |   -9186.56    |   18490.12    |    18486.08     |
+|               Node2               |   0.05   |    2     |    0.02 (48.66%)   |   -9186.42    |   18489.85    |    18486.08     |
+|          Cnig_Cni_sulp_3          |   0.04   |    2     |   50.03 ( 1.17%)   |   -9177.38    |   18471.76    |    18471.76     |
+|          Cnig_Cni_sulp_3          |   0.04   |    3     |  182.62 ( 1.01%)   |   -9177.22    |   18475.51    |    18471.76     |
+|        Cbri_WBGene00041248        |   0.03   |    2     |    0.25 (24.00%)   |   -9177.28    |   18475.65    |    18471.76     |
+|               Node4               |   0.03   |    2     |   >1000 ( 0.27%)   |   -9174.02    |   18469.11    |    18469.11     |
+|               Node4               |   0.03   |    3     |  200.02 ( 0.22%)   |   -9174.22    |   18473.60    |    18469.11     |
+|               Node3               |   0.02   |    2     |    1.00 ( 1.82%)   |   -9173.97    |   18473.08    |    18469.11     |
+|          Clat_FL83_02013          |   0.02   |    2     |    0.07 (99.88%)   |   -9174.02    |   18473.18    |    18469.11     |
+|        Crem_WBGene00065495        |   0.02   |    2     |    0.25 ( 0.00%)   |   -9174.02    |   18473.18    |    18469.11     |
+
+### Rate class analyses summary
+*  2 branches with **3** rate classes
+*  6 branches with **2** rate classes
+*  5 branches with **1** rate classes
+
+### Annotated Tree
+(Cele_WBGene00018283{2},(((Cbre_WBGene00162777{3},Ctro_Csp11_Scaffold629_g11019{2})Node4{2},(Cbri_WBGene00041248{1},Cnig_Cni_sulp_3{2})Node7{2})Node3{1},(Clat_FL83_02013{1},Crem_WBGene00065495{1})Node10{2})Node2{1},Cino_Sp34_X0164200{3})
+
+----
+
+```
+|-----------Cele_WBGene00018283 (2)
+|        |---------Cbre_WBGene00162777 (3)
+|     |--+Node4 (2)
+|     |  |---------Ctro_Csp11_Scaffold629_g11019 (2)
+|   |-+Node3 (1)
+|   | |       |--Cbri_WBGene00041248 (1)
+|   | |-------+Node7 (2)
+|   |         |--Cnig_Cni_sulp_3 (2)
+|---+Node2 (1)
+|   |      |-Clat_FL83_02013 (1)
+|   |------+Node10 (2)
+|          |-Crem_WBGene00065495 (1)
+|------------Cino_Sp34_X0164200 (3)
+```
+
+
+### Improving parameter estimates of the adaptive rate class model
+* Log(L) = -9148.39, AIC-c = 18417.86 (60 estimated parameters)
+
+### Testing selected branches for selection
+
+|              Branch               |  Rates   |     Max. dN/dS     | Sites @ EBF>=100 |      Test LRT      |Uncorrected p-value |
+|-----------------------------------|----------|--------------------|------------------|--------------------|--------------------|
+|        Cino_Sp34_X0164200         |     3    |   >1000 ( 0.95%)   |          5       |        0.82        |       0.27173      |
+|        Cele_WBGene00018283        |     2    |    5.73 ( 0.63%)   |          1       |        1.00        |       0.24592      |
+|   Ctro_Csp11_Scaffold629_g11019   |     2    |    0.86 ( 6.08%)   |       N/A        |        0.00        |       1.00000      |
+|        Cbre_WBGene00162777        |     3    |  636.06 ( 2.06%)   |         26       |        6.71        |       0.01238      |
+|               Node7               |     2    |    1.39 ( 7.36%)   |         21       |        0.32        |       0.37025      |
+|              Node10               |     2    |    1.79 ( 4.73%)   |         22       |        1.24        |       0.21445      |
+|               Node2               |     1    |   0.02 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+|          Cnig_Cni_sulp_3          |     2    |   49.30 ( 1.01%)   |          8       |        8.70        |       0.00452      |
+|        Cbri_WBGene00041248        |     1    |   0.05 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+|               Node4               |     2    |   >1000 ( 0.25%)   |          1       |        3.64        |       0.05996      |
+|               Node3               |     1    |   0.02 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+|          Clat_FL83_02013          |     1    |   0.06 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+|        Crem_WBGene00065495        |     1    |   0.00 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+----
+### Adaptive branch site random effects likelihood test 
+Likelihood ratio test for episodic diversifying positive selection at Holm-Bonferroni corrected _p =   0.0500_ found **0** branches under selection among **13** tested.
+
+
+### Annotated Tree
+(Cele_WBGene00018283,(((Cbre_WBGene00162777,Ctro_Csp11_Scaffold629_g11019)Node4,(Cbri_WBGene00041248,Cnig_Cni_sulp_3)Node7)Node3,(Clat_FL83_02013,Crem_WBGene00065495)Node10)Node2,Cino_Sp34_X0164200)
+
+----
+
+```
+|-----------Cele_WBGene00018283 (N.S)
+|        |---------Cbre_WBGene00162777 (N.S)
+|     |--+Node4 (N.S)
+|     |  |---------Ctro_Csp11_Scaffold629_g11019 (N.S)
+|   |-+Node3 (N.S)
+|   | |       |--Cbri_WBGene00041248 (N.S)
+|   | |-------+Node7 (N.S)
+|   |         |--Cnig_Cni_sulp_3 (N.S)
+|---+Node2 (N.S)
+|   |      |-Clat_FL83_02013 (N.S)
+|   |------+Node10 (N.S)
+|          |-Crem_WBGene00065495 (N.S)
+|------------Cino_Sp34_X0164200 (N.S)
+```
+

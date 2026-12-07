@@ -1,0 +1,116 @@
+
+Analysis Description
+--------------------
+MEME (Mixed Effects Model of Evolution) estimates a site-wise synonymous
+(&alpha;) and a two-category mixture of non-synonymous (&beta;-, with
+proportion p-, and &beta;+ with proportion [1-p-]) rates, and uses a
+likelihood ratio test to determine if &beta;+ > &alpha; at a site. The
+estimates aggregate information over a proportion of branches at a site,
+so the signal is derived from episodic diversification, which is a
+combination of strength of selection [effect size] and the proportion of
+the tree affected. A subset of branches can be selected for testing as
+well, in which case an additional (nuisance) parameter will be inferred
+-- the non-synonymous rate on branches NOT selected for testing.
+Multiple partitions within a NEXUS file are also supported for
+recombination - aware analysis. Version 3.0 adds a different format for
+ancestral state reconstruction, branch-site posterior storage, and
+site-level heterogeneity testing. Version 4 adds support for multiple
+hits and more than 2 rate classes on omega, as well as site-level
+imputation option. Version 4.1 fixes bugs with EBF computation for > 2
+more rates and MH reporting. 
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+
+- __Citation__: Detecting Individual Sites Subject to Episodic Diversifying Selection.
+_PLoS Genet_ 8(7): e1002764.
+
+- __Written by__: Sergei L. Kosakovsky Pond, Steven Weaver
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 4.1
+
+
+>code => Universal
+/home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/trees/sulp-2.nwk
+results/trees/sulp-2.nwk
+
+>Loaded a multiple sequence alignment with **8** sequences, **815** codons, and **1** partitions from `/home/acmeyers2/BSC426_526_Fall2026/bicarb_evo/results/aln/sulp-2.codon.aln`
+
+>branches => All
+
+>Select the p-value threshold to use when testing for selection (permissible range = [0,1], default value = 0.1): 
+>pvalue => 0.1
+
+>[Advanced setting, will result in MUCH SLOWER run time] Perform parametric bootstrap resampling to derive site-level null LRT distributions up to this many replicates per site. Recommended use for small to medium (<30 sequences) datasets (permissible range = [0,1000], default value = 50, integer): 
+>resample => 0
+The number omega rate classes to include in the model [2 is the strongly recommended default] (permissible range = [2,4], default value = 2, integer): 
+>rates => 2
+
+>multiple-hits => None
+
+>impute-states => No
+
+>precision => standard
+
+
+### Branches to include in the MEME analysis
+Selected 13 branches to include in the MEME analysis: `Cele_WBGene00017464, Cbre_WBGene00151375, Ctro_Csp11_Scaffold626_g6603, Node3, Cbri_WBGene00035122, Cnig_Cni_sulp_2, Node7, Clat_FL83_00486, Crem_WBGene00051652, Node10, Node6, Node2, Cino_Sp34_X0237100`
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+
+>kill-zero-lengths => Yes
+* Log(L) = -15307.81, AIC-c = 30657.67 (21 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  2.034
+
+### Obtaining the global omega estimate based on relative GTR branch lengths and nucleotide substitution biases
+* Log(L) = -14381.85, AIC-c = 28819.95 (28 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  2.772
+* non-synonymous/synonymous rate ratio for *test* =   0.1785
+
+>full-model => Yes
+Only analyze sites whose 1-based indices match the following list (null to skip) : 
+>limit-to-sites => null
+For sites whose 1-based indices match the following list, write out likelihood function snapshots (null string to skip) : 
+>save-lf-for-sites => null
+
+### Improving branch lengths, nucleotide substitution biases, and global dN/dS ratios under a full codon model
+* Log(L) = -14326.34
+* Log(L) = -14326.34, AIC-c = 28708.92 (28 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  3.076
+* non-synonymous/synonymous rate ratio for *test* =   0.1443
+
+### For partition 1 these sites are significant at p <=0.1
+
+|   Codon    | Partition  |   alpha    |non-syn rate (beta) distribution, rates : weights|    LRT     |Episodic selection detected?| # branches |         List of most common codon substitutions at this site          |
+|:----------:|:----------:|:----------:|:-----------------------------------------------:|:----------:|:--------------------------:|:----------:|:---------------------------------------------------------------------:|
+|     42     |     1      |    0.391   |             0.39/550.40 : 0.83/0.17             |    4.753   |      Yes, p =  0.0428      |     0      |                      [1]aAA>aTT,Aaa>Gaa,AAA>TTG                       |
+|    293     |     1      |    0.209   |             0.00/191.11 : 0.83/0.17             |    5.789   |      Yes, p =  0.0251      |     2      |                          [1]ATA>TCT,TtG>AtA                           |
+|    407     |     1      |    1.365   |             0.00/24.60 : 0.91/0.09              |    3.767   |      Yes, p =  0.0714      |     1      |                          [1]gcC>gcT,GCc>TGc                           |
+|    421     |     1      |    0.000   |             0.00/16.02 : 0.80/0.20              |    4.142   |      Yes, p =  0.0588      |     1      |                          [1]aAa>aGa,aAA>aTC                           |
+|    426     |     1      |    0.000   |             0.00/96.95 : 0.92/0.08              |    7.700   |      Yes, p =  0.0095      |     1      |                              [1]GGA>TCT                               |
+|    438     |     1      |    0.000   |             0.00/45.41 : 0.65/0.35              |    4.503   |      Yes, p =  0.0487      |     0      |                  [1]aCA>aTG,ACa>CTa,ATg>GAg,CtA>AtT                   |
+|    472     |     1      |    0.000   |             0.00/10.18 : 0.50/0.50              |    4.057   |      Yes, p =  0.0614      |     0      |                  [1]aGA>aAC,aGA>aTG,Aga>Gga,AGA>TAC                   |
+|    501     |     1      |    2.186   |             0.00/62.86 : 0.89/0.11              |    3.299   |      Yes, p =  0.0913      |     1      |                          [1]gcT>gcA,GCt>TTt                           |
+|    533     |     1      |    0.319   |             0.32/353.03 : 0.91/0.09             |    5.072   |      Yes, p =  0.0363      |     0      |                          [1]Cca>Gca,CCA>TGC                           |
+|    544     |     1      |    0.000   |              0.00/3.16 : 0.01/0.99              |    5.766   |      Yes, p =  0.0254      |     0      |                         [2]TCg>GAg|[1]Tcg>Ccg                         |
+|    565     |     1      |    0.000   |              0.00/7.95 : 0.62/0.38              |    4.270   |      Yes, p =  0.0550      |     1      |                      [1]aAC>aTG,AaC>CaA,AAc>GTc                       |
+|    568     |     1      |    0.000   |              0.00/8.06 : 0.65/0.35              |    3.232   |      Yes, p =  0.0945      |     2      |                      [1]agT>agA,GAt>AGt,gaT>gaG                       |
+|    570     |     1      |    0.000   |            0.00/4214.27 : 0.75/0.25             |    3.404   |      Yes, p =  0.0863      |     1      |                      [1]aCA>aTT,ACA>GAT,GAT>ATG                       |
+|    585     |     1      |    0.010   |             0.01/13.57 : 0.80/0.20              |    5.270   |      Yes, p =  0.0328      |     1      |                          [1]gAg>gGg,GGG>TCC                           |
+|    586     |     1      |    0.013   |             0.00/117.99 : 0.54/0.46             |    4.579   |      Yes, p =  0.0469      |     0      |              [1]ACC>CTA,ACC>GAT,ACc>GGc,ACC>TAT,Tat>Aat               |
+|    675     |     1      |    0.412   |             0.22/172.35 : 0.84/0.16             |    3.221   |      Yes, p =  0.0951      |     0      |                          [1]TCT>AGC,Tct>Gct                           |
+|    677     |     1      |    0.000   |              0.00/5.42 : 0.01/0.99              |    3.811   |      Yes, p =  0.0698      |     0      |                  [1]Atc>Ttc,GTc>AAc,Gtc>Atc,gTC>gAA                   |
+|    688     |     1      |    0.001   |            0.00/7767.15 : 0.77/0.23             |    5.300   |      Yes, p =  0.0323      |     0      |                          [1]AAA>GTC,AAA>TGT                           |
+|    695     |     1      |    1.174   |             0.55/104.48 : 0.89/0.11             |    6.958   |      Yes, p =  0.0138      |     1      |                      [1]TCt>AGt,Tct>Gct,tcT>tcC                       |
+|    711     |     1      |    1.963   |            0.92/1723.83 : 0.89/0.11             |    3.937   |      Yes, p =  0.0654      |     0      |                      [1]AaA>GaG,AAA>TGT,tGt>tCt                       |
+|    712     |     1      |    0.000   |             0.00/374.58 : 0.82/0.18             |    4.463   |      Yes, p =  0.0498      |     1      |                          [1]AaT>CaA,CaA>TaT                           |
+|    718     |     1      |    0.000   |              0.00/3.90 : 0.01/0.99              |    3.529   |      Yes, p =  0.0809      |     0      |                  [1]Gat>Aat,GGt>CTt,gGt>gAt,gGt>gCt                   |
+|    725     |     1      |    0.000   |             0.00/12.77 : 0.49/0.51              |    4.382   |      Yes, p =  0.0519      |     0      |                      [1]AAt>GTt,AAt>TCt,tCt>tTt                       |
+|    734     |     1      |    0.000   |             0.00/27.78 : 0.45/0.55              |    6.311   |      Yes, p =  0.0192      |     0      |                  [1]Aag>Cag,Atc>Gtc,CAG>ATC,CAg>TGg                   |
+|    752     |     1      |    0.017   |             0.01/249.52 : 0.83/0.17             |    6.287   |      Yes, p =  0.0195      |     0      |                              [1]AAG>TCT                               |
+|    777     |     1      |    0.000   |            0.00/1287.56 : 0.84/0.16             |   10.310   |      Yes, p =  0.0025      |     0      |                          [1]CaA>AaC,CAA>ACT                           |
+|    796     |     1      |    0.000   |             0.00/68.72 : 0.70/0.30              |    4.843   |      Yes, p =  0.0409      |     0      |                      [1]TGc>ATc,TGC>GAA,TGC>GTA                       |
+
+### ** Found _27_ sites under episodic diversifying positive selection at p <= 0.1**

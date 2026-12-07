@@ -1,0 +1,17 @@
+# conda env create -f config/environment.yml ; conda activate bicarb_evo
+# After creating, record exact versions for your Methods:  bash scripts/record_versions.sh
+name: bicarb_evo
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - mafft
+  - pal2nal
+  - trimal
+  - orthofinder
+  - iqtree
+  - hyphy
+  - usalign

@@ -1,0 +1,19 @@
+# tag	species	source	bioproject	release	url_prefix
+# url_prefix is NOT a working link by itself: the download script appends .CDS_transcripts.fa.gz (and
+# .annotations.gff3.gz for C. elegans). To see the full URLs:  bash scripts/00_download.sh --list
+# All species from WormBase ParaSite release WBPS19 (built on WormBase WS291), https://parasite.wormbase.org/ftp.html
+# URL pattern: .../releases/WBPS19/species/<species>/<BioProject>/<species>.<BioProject>.WBPS19.<file>.gz
+# Files fetched: CDS_transcripts.fa.gz for every species, annotations.gff3.gz for C. elegans.
+# If ParaSite has moved to a newer release, change WBPS19 everywhere below (and in your Methods).
+# The first three rows are the species in the proposal. Rows starting with "#opt" are optional sister species that add
+# statistical power: remove "#opt " to enable.
+# Alternative assemblies on ParaSite (not used): C. briggsae QX1410_PRJNA784955 / VX34_PRJNA784955;
+# C. remanei PRJNA248909, PRJNA248911, PRJNA577507.
+Cele	Caenorhabditis_elegans	ParaSite	PRJNA13758	WBPS19	https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/caenorhabditis_elegans/PRJNA13758/caenorhabditis_elegans.PRJNA13758.WBPS19
+Cbri	Caenorhabditis_briggsae	ParaSite	PRJNA10731	WBPS19	https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/caenorhabditis_briggsae/PRJNA10731/caenorhabditis_briggsae.PRJNA10731.WBPS19
+Crem	Caenorhabditis_remanei	ParaSite	PRJNA53967	WBPS19	https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/caenorhabditis_remanei/PRJNA53967/caenorhabditis_remanei.PRJNA53967.WBPS19
+Cnig	Caenorhabditis_nigoni	ParaSite	PRJNA384657	WBPS19	https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/caenorhabditis_nigoni/PRJNA384657/caenorhabditis_nigoni.PRJNA384657.WBPS19
+Cino	Caenorhabditis_inopinata	ParaSite	PRJDB5687	WBPS19	https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/caenorhabditis_inopinata/PRJDB5687/caenorhabditis_inopinata.PRJDB5687.WBPS19
+Clat	Caenorhabditis_latens	ParaSite	PRJNA248912	WBPS19	https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/caenorhabditis_latens/PRJNA248912/caenorhabditis_latens.PRJNA248912.WBPS19
+Ctro	Caenorhabditis_tropicalis	ParaSite	PRJNA53597	WBPS19	https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/caenorhabditis_tropicalis/PRJNA53597/caenorhabditis_tropicalis.PRJNA53597.WBPS19
+Cbre	Caenorhabditis_brenneri	ParaSite	PRJNA20035	WBPS19	https://ftp.ebi.ac.uk/pub/databases/wormbase/parasite/releases/WBPS19/species/caenorhabditis_brenneri/PRJNA20035/caenorhabditis_brenneri.PRJNA20035.WBPS19

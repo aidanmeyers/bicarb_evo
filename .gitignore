@@ -1,0 +1,9 @@
+data/
+results_orthofinder/
+results/af3/
+*.cif
+*.zip
+__pycache__/
+logs/
+*.out
+*.err

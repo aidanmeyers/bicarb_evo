@@ -1,0 +1,226 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    uahpc-compute096 (AVX512, FMA3, 1511 GB RAM)
+Command: /scratch/acmeyers2/BSC426_526_Fall2026/.conda/envs/bicarb_evo/bin/iqtree3 -s results/aln/abts-1.codon.aln -st DNA -m MFP -B 1000 -T 8 --prefix results/trees/abts-1 -redo -quiet
+Seed:    958970 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov 29 17:23:40 2026
+Kernel:  AVX+FMA - 8 threads (8 CPU cores detected)
+
+Reading alignment file results/aln/abts-1.codon.aln ... Fasta format detected
+Reading fasta file: done in 0.00035882 secs using 49.61% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00376105 secs using 647.3% CPU
+Alignment has 7 sequences with 3780 columns, 593 distinct patterns
+762 parsimony-informative, 450 singleton sites, 2568 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.09673e-05 secs using 337.4% CPU
+   1  Cele_WBGene00009920              3.57%    failed      2.39%
+   2  Cbri_WBGene00026827             11.19%    passed     90.91%
+   3  Cino_Sp34_10134620              12.14%    passed     65.12%
+   4  Clat_FL83_14316                 11.27%    passed     52.45%
+   5  Cnig_Cni-abts-1                  7.94%    passed     62.61%
+   6  Crem_WBGene00066611              6.11%    passed     52.35%
+   7  Ctro_Csp11.Scaffold630.g17027    7.86%    passed     55.69%
+****  TOTAL                            8.58%  1 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 3.29018e-05 secs using 483.3% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.000 seconds
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -13689.612
+Optimal log-likelihood: -13689.570
+Rate parameters:  A-C: 1.78014  A-G: 5.46818  A-T: 2.83954  C-G: 1.18114  C-T: 10.51868  G-T: 1.00000
+Base frequencies:  A: 0.284  C: 0.224  G: 0.211  T: 0.280
+Proportion of invariable sites: 0.331
+Gamma shape alpha: 0.582
+Parameters optimization took 1 rounds (0.002 sec)
+Time for fast ML tree search: 0.027 seconds
+
+NOTE: ModelFinder requires 3 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 3780 epsilon: 0.100) ...
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Akaike Information Criterion:           GTR+F+R2
+Corrected Akaike Information Criterion: GTR+F+R2
+Bayesian Information Criterion:         TIM2+F+R2
+Best-fit model: TIM2+F+R2 chosen according to BIC
+
+All model information printed to results/trees/abts-1.model.gz
+CPU time for ModelFinder: 4.660 seconds (0h:0m:4s)
+Wall-clock time for ModelFinder: 0.603 seconds (0h:0m:0s)
+Generating 1000 samples for ultrafast bootstrap (seed: 958970)...
+
+NOTE: 2 MB RAM (0 GB) is required!
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -13696.424
+2. Current log-likelihood: -13696.279
+Optimal log-likelihood: -13696.234
+Rate parameters:  A-C: 2.05043  A-G: 4.75834  A-T: 2.05043  C-G: 1.00000  C-T: 8.55384  G-T: 1.00000
+Base frequencies:  A: 0.284  C: 0.224  G: 0.211  T: 0.280
+Site proportion and rates:  (0.684,0.107) (0.316,2.934)
+Parameters optimization took 2 rounds (0.004 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 7.9155e-05 secs using 881.8% CPU
+Computing ML distances took 0.000142 sec (of wall-clock time) 0.001110 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 5.50747e-05 secs using 746.3% CPU
+Constructing RapidNJ tree: done in 0.000223875 secs using 383.2% CPU
+Computing RapidNJ tree took 0.000322 sec (of wall-clock time) 0.001545 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -13705.871
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.041 second
+Computing log-likelihood of 35 initial trees ... 0.096 seconds
+Current best score: -13696.234
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -13696.208
+Iteration 10 / LogL: -13696.220 / Time: 0h:0m:1s
+Iteration 20 / LogL: -13697.749 / Time: 0h:0m:1s
+Finish initializing candidate tree set (2)
+Current best tree score: -13696.208 / CPU time: 0.287
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -13696.207
+Iteration 30 / LogL: -13699.736 / Time: 0h:0m:1s (0h:0m:1s left)
+UPDATE BEST LOG-LIKELIHOOD: -13696.207
+UPDATE BEST LOG-LIKELIHOOD: -13696.207
+Iteration 40 / LogL: -13703.366 / Time: 0h:0m:1s (0h:0m:0s left)
+UPDATE BEST LOG-LIKELIHOOD: -13696.207
+Iteration 50 / LogL: -13696.241 / Time: 0h:0m:1s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -13721.835
+Iteration 60 / LogL: -13696.218 / Time: 0h:0m:1s (0h:0m:0s left)
+Iteration 70 / LogL: -13696.218 / Time: 0h:0m:1s (0h:0m:0s left)
+Iteration 80 / LogL: -13696.211 / Time: 0h:0m:1s (0h:0m:0s left)
+Iteration 90 / LogL: -13701.331 / Time: 0h:0m:1s (0h:0m:0s left)
+UPDATE BEST LOG-LIKELIHOOD: -13696.207
+Iteration 100 / LogL: -13704.932 / Time: 0h:0m:1s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -13721.835
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:1s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -13696.207
+2. Current log-likelihood: -13696.188
+3. Current log-likelihood: -13696.173
+4. Current log-likelihood: -13696.161
+Optimal log-likelihood: -13696.150
+Rate parameters:  A-C: 2.04829  A-G: 4.74012  A-T: 2.04829  C-G: 1.00000  C-T: 8.60110  G-T: 1.00000
+Base frequencies:  A: 0.284  C: 0.224  G: 0.211  T: 0.280
+Site proportion and rates:  (0.689,0.112) (0.311,2.968)
+Parameters optimization took 4 rounds (0.007 sec)
+BEST SCORE FOUND : -13696.150
+Creating bootstrap support values...
+Split supports printed to NEXUS file results/trees/abts-1.splits.nex
+Total tree length: 0.965
+
+Total number of iterations: 102
+CPU time used for tree search: 6.266 sec (0h:0m:6s)
+Wall-clock time used for tree search: 0.822 sec (0h:0m:0s)
+Total CPU time used: 12.238 sec (0h:0m:12s)
+Total wall-clock time used: 1.613 sec (0h:0m:1s)
+
+Computing bootstrap consensus tree...
+Reading input file results/trees/abts-1.splits.nex...
+7 taxa and 17 splits.
+Consensus tree written to results/trees/abts-1.contree
+Reading input trees file results/trees/abts-1.contree
+Log-likelihood of consensus tree: -13696.150
+
+Analysis results written to: 
+  IQ-TREE report:                results/trees/abts-1.iqtree
+  Maximum-likelihood tree:       results/trees/abts-1.treefile
+  Likelihood distances:          results/trees/abts-1.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          results/trees/abts-1.splits.nex
+  Consensus tree:                results/trees/abts-1.contree
+  Screen log file:               results/trees/abts-1.log
+
+Date and Time: Sun Nov 29 17:23:42 2026
